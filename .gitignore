@@ -36,3 +36,11 @@ venv/
 *.log
 *.tmp
 tmp/
+
+# Spec2Excel: PDFs reais e matrizes geradas (podem ser confidenciais)
+exemplos/
+*_matriz.xlsx
+.pytest_cache/
+
+# Especificações de clientes (confidenciais) não vão para o git
+*.pdf

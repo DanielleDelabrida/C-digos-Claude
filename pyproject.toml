@@ -1,0 +1,10 @@
+[project]
+name = "spec2excel"
+version = "0.1.0"
+description = "Leitura de especificações técnicas em PDF e geração da matriz de responsabilidade em Excel"
+requires-python = ">=3.10"
+dependencies = ["pymupdf>=1.24", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
